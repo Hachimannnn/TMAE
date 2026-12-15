@@ -9,6 +9,193 @@
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 <style>
  
+/* ==================================
+   ERGONEST - PREMIUM REBRANDING
+================================== */
+
+:root {
+    --ink: #292B27;
+    --muted: #77786E;
+    --violet: #263B32;
+    --coral: #B87958;
+    --mint: #A4A58A;
+    --sun: #D9C8A7;
+    --rose: #C9A995;
+    --bg: #F5F1E9;
+    --line: rgba(41,43,39,.13);
+    --r: 12px;
+
+    --serif: 'Newsreader', Georgia, serif;
+    --sans: 'Be Vietnam Pro', sans-serif;
+}
+
+/* BACKGROUND */
+
+body {
+    background: #F5F1E9;
+    color: #292B27;
+}
+
+body::before {
+    background:
+        radial-gradient(
+            40% 35% at 10% 10%,
+            #E9E1D3, transparent 70%
+        ),
+        radial-gradient(
+            40% 35% at 90% 20%,
+            #DDE1D5, transparent 70%
+        );
+    animation: none;
+}
+
+/* CARDS */
+
+.glass {
+    background: #FFFEFA;
+    border: 1px solid #E8E1D5;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(41,43,39,.045);
+}
+
+/* HEADER */
+
+header {
+    background: rgba(245,241,233,.96);
+}
+
+.main-nav {
+    background: #FFFEFA;
+    border-color: #E8E1D5;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(41,43,39,.04);
+}
+
+.logo span {
+    color: #B87958;
+}
+
+/* BUTTONS */
+
+.btn-main {
+    background: #263B32;
+    color: white;
+    box-shadow: none;
+}
+
+.btn-main:hover {
+    background: #3C5949;
+}
+
+.btn-ghost {
+    background: transparent;
+    border-color: #263B32;
+    color: #263B32;
+}
+
+/* PRODUCT CARDS */
+
+.card {
+    border-radius: 12px;
+    box-shadow: 0 5px 22px rgba(41,43,39,.04);
+}
+
+.card:hover {
+    box-shadow: 0 15px 35px rgba(41,43,39,.09);
+}
+
+.tag {
+    color: #B87958;
+}
+
+.chips span {
+    background: #E9E8DD;
+    color: #3F5142;
+}
+
+.badge {
+    background: #263B32;
+}
+
+/* PRODUCT SECTION */
+
+.pimg {
+    border-radius: 10px;
+}
+
+.head h2 {
+    color: #263B32;
+}
+
+/* BENEFITS */
+
+.ben {
+    border-radius: 12px;
+}
+
+.ben i {
+    border-radius: 8px;
+}
+
+/* CALL TO ACTION */
+
+.cta .box {
+    background: #263B32;
+    border-radius: 16px;
+}
+
+.btn-light {
+    background: #F5F1E9;
+    color: #263B32;
+}
+
+/* SEARCH */
+
+.search-box {
+    background: #F5F1E9;
+    border-color: #E3DCCF;
+}
+
+/* CART */
+
+.nav-icon:hover {
+    background: #E9E8DD;
+    color: #263B32;
+}
+
+.cart-count {
+    background: #B87958;
+}
+
+/* FAQ */
+
+.q {
+    border-color: #E5DED2;
+}
+
+.q i::before,
+.q i::after {
+    background: #B87958;
+}
+
+/* FOOTER */
+
+footer {
+    border-color: #E5DED2;
+    background: #EEE9DF;
+}
+
+/* MOBILE */
+
+@media(max-width:620px) {
+    .main-nav {
+        border-radius: 10px;
+    }
+}
+
+ 
 /* ===== ERGONEST NEW HEADER ===== */
 
 header {
