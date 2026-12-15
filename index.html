@@ -8,6 +8,133 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 <style>
+ 
+/* ===== ERGONEST NEW HEADER ===== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 14px 0;
+    background: rgba(251,250,255,.92);
+    backdrop-filter: blur(18px);
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 14px 22px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 8px 30px rgba(30,27,58,.05);
+}
+
+.main-nav .logo {
+    flex-shrink: 0;
+    font-size: 1.1rem;
+    letter-spacing: .12em;
+}
+
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+    font-size: .9rem;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    width: 220px;
+    padding: 0 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #F7F6FA;
+}
+
+.search-box input {
+    width: 100%;
+    margin: 0;
+    padding: 10px 4px;
+    border: 0;
+    outline: none;
+    background: transparent;
+    color: var(--ink);
+    font: .85rem var(--sans);
+}
+
+.search-box input::placeholder {
+    color: var(--muted);
+}
+
+.nav-icon {
+    position: relative;
+    padding: 10px 13px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #fff;
+    color: var(--ink);
+    cursor: pointer;
+    font: 500 .85rem var(--sans);
+}
+
+.nav-icon:hover {
+    background: #F0EDFF;
+    color: var(--violet);
+}
+
+.cart-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 19px;
+    height: 19px;
+    margin-left: 4px;
+    border-radius: 50%;
+    background: var(--violet);
+    color: #fff;
+    font-size: .7rem;
+}
+
+@media(max-width:980px) {
+    .main-nav ul {
+        display: none;
+    }
+
+    .search-box {
+        width: 180px;
+    }
+}
+
+@media(max-width:620px) {
+    .main-nav {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .nav-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .search-box {
+        flex: 1;
+        min-width: 130px;
+    }
+}
+
 :root{--ink:#1E1B3A;--muted:#625F80;--violet:#6C5CE7;--coral:#FF6B4A;--mint:#2EC4B6;--sun:#FFC857;--rose:#FF8FA3;--bg:#FBFAFF;--line:rgba(30,27,58,.1);--r:24px;
 --serif:'Newsreader',Georgia,serif;--sans:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif}
 *{box-sizing:border-box;margin:0}
